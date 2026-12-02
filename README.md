@@ -7,7 +7,9 @@
 **Plants vs. Zombies 2: Reflourished on Nintendo Switch**
 
 An unofficial Nintendo Switch port of
-**Plants vs. Zombies 2: Reflourished 1.4.2**
+**Plants vs. Zombies 2: Reflourished**
+1.0.0 supports 1.4.2
+1.0.1+ supports 1.5.0
 
 Built on the `pvz2_nx` Nintendo Switch runtime.
 
@@ -37,28 +39,22 @@ Controller behaviour changes automatically depending on whether you are navigati
 
 ### General
 
-| Input           | Action                                             |
-| --------------- | -------------------------------------------------- |
-| **A**           | Tap / select / confirm                             |
-| **B**           | Back in menus                                      |
-| **Left Stick**  | Move the cursor                                    |
-| **D-Pad**       | Move the cursor / focus                            |
-| **Minus (-)**   | Show / hide the controller cursor or focus overlay |
-| **Touchscreen** | Native touch controls in handheld mode             |
-
-### During a Level
-
-| Input                    | Action                                       |
-| ------------------------ | -------------------------------------------- |
-| **Left Stick**           | Move freely over the lawn                    |
-| **D-Pad**                | Move between the 9×5 lawn cells              |
-| **A**                    | Plant the selected plant on the focused cell |
-| **L / R**                | Select the previous / next seed packet       |
-| **Plus (+)**             | Pause / resume                               |
-| **Double-tap B**         | Use the shovel on the focused plant          |
-| **Double-tap X**         | Use Plant Food on the focused plant          |
-| **Hold ZL + Left Stick** | Temporarily switch to the free cursor        |
-| **Hold ZL + A**          | Tap / drag using the free cursor             |
+| Input | Action |
+| --- | --- |
+| Left Stick | Move the leaf cursor freely. On the lawn, sun under its path is collected. |
+| D-pad | Move one tile at a time on the lawn. Hold to repeat. Move the pointer in menus, on the seed chooser, and at the power-up bar. |
+| A | Plant the highlighted seed packet on the current lawn tile, subject to the game's sun and cooldown rules. Tap or drag with the pointer elsewhere. Confirm in dialogs. |
+| B | On the lawn, hold to pick up the shovel, then release to dig at the cursor. Outside play, send Back. |
+| X | Hold to pick up plant food, move to a plant, then release. |
+| L / R | Cycle from the first highlighted packet and pick up the new seed when the game allows it. Expensive and recharging packets still get a highlight. Page through swipeable menus and port dialogs. |
+| ZR | Hold to collect all sun and coins on the lawn in normal controller mode. |
+| Y | Toggle the level's own fast-forward button. |
+| Minus | Switch between touch mode and controller mode. |
+| ZL | Move the cursor to the power-up bar or return it to the lawn. |
+| Plus | Pause or resume a level, or activate Let's Rock when the seed chooser is visible. |
+| R3 | Toggle between left- and right-stick pointer control. With the right stick active, ZR also taps and drags. |
+| Touchscreen | Tap or drag directly, including two simultaneous fingers. |
+| Hold L + R, then press Plus | Exit the port. |
 
 ### Plant Selection
 
